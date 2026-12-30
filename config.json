@@ -1,0 +1,9 @@
+{
+  "BackupRoot": "%LOCALAPPDATA%\\HerdBackup",
+  "DailyTime": "18:00",
+  "RetentionDays": 14,
+  "DefaultPort": 3306,
+  "DumpTimeoutMinutes": 60,
+  "HerdCommand": "",
+  "MySqlDumpPath": ""
+}
